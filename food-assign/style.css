@@ -573,7 +573,7 @@ li:nth-child(3){
 }
 
 .footer-form input{
-    width: 30%;
+    width: 450px;
     height: 35px;
     background-color: #feae3f;
     border: none;
@@ -749,11 +749,11 @@ footer{
 
     .boxex, .img{
     border-radius: 60% ;
-    height: 120px;
-    width: 120px;
+    height: 100px;
+    width: 100px;
     position: absolute;
     top: -60px;
-    right: 30%;
+    right: 24%;
 }
 
 .second-section{
@@ -766,6 +766,7 @@ footer{
 .frying{
     width: 100%;
 }
+
 
 .services-img :nth-child(1){
     right: -70px;
@@ -803,7 +804,7 @@ article{
 }
 
 .footer-form input, textarea, .footer button{
-    width: 400px;
+    width: 100%;
     height: 35px;
     background-color: #feae3f;
     border: none;
