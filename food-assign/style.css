@@ -579,6 +579,7 @@ li:nth-child(3){
     border: none;
     outline: none; 
     padding: 0px 15px;
+    color: white;
 }
 
 .footer-form textarea{
@@ -587,6 +588,7 @@ li:nth-child(3){
     border: none;
     outline: none;
     padding: 15px;
+    color: white;
 }
 
 .footer-form input::placeholder{
